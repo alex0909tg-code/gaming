@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameZone | Professional Gaming Hub</title>
+
+    <!-- =======================
+         GOOGLE FONTS
+    ======================== -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <!-- =======================
+         INTERNAL CSS
+    ======================== -->
+    <style>
+        :root {
+            --primary: #00ffcc;
+            --secondary: #ff0055;
+            --dark: #0b0f19;
+            --light: #ffffff;
+            --gray: #9ca3af;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: var(--dark);
+            color: var(--light);
+            line-height: 1.6;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* =======================
+           NAVBAR
+        ======================== */
+        header {
+            background: rgba(11, 15, 25, 0.95);
+            padding: 15px 60px;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 1.6rem;
+            color: var(--primary);
+            font-weight: 800;
+        }
+
+        .nav-links a {
+            margin-left: 30px;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary);
+        }
+
+        /* =======================
+           HERO SECTION
+        ======================== */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(to bottom, rgba(0,0,0,0.6), rgba(11,15,25,1)),
+                        url('https://images.unsplash.com/photo-1605902711622-cfb43c44367f') center/cover;
+            display: flex;
+            align-items: center;
+            padding: 0 60px;
+        }
+
+        .hero-content {
+            max-width: 600px;
+        }
+
+        .hero h1 {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+        }
+
+        .hero span {
+            color: var(--primary);
+        }
+
+        .hero p {
+            color: var(--gray);
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            padding: 12px 30px;
+            background: var(--primary);
+            color: #000;
+            font-weight: bold;
+            border-radius: 4px;
+            transition: transform 0.3s, box-shadow 0.3s;
+            display: inline-block;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(0,255,204,0.4);
+        }
+
+        /* =======================
+           SECTIONS
+        ======================== */
+        section {
+            padding: 100px 60px;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .section-title h2 {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 2.5rem;
+        }
+
+        .section-title p {
+            color: var(--gray);
+        }
+
+        /* =======================
+           GAMES GRID
+        ======================== */
+        .games-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .game-card {
+            background: #12172a;
+            border-radius: 10px;
+            overflow: hidden;
+            transition: transform 0.3s;
+        }
+
+        .game-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .game-card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .game-info {
+            padding: 20px;
+        }
+
+        .game-info h3 {
+            margin-bottom: 10px;
+        }
+
+        .game-info p {
+            color: var(--gray);
+            font-size: 0.9rem;
+        }
+
+        /* =======================
+           ABOUT SECTION
+        ======================== */
+        .about {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .about img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        /* =======================
+           FOOTER
+        ======================== */
+        footer {
+            background: #05070d;
+            text-align: center;
+            padding: 40px;
+            color: var(--gray);
+        }
+
+        /* =======================
+           RESPONSIVE
+        ======================== */
+        @media (max-width: 768px) {
+            header {
+                padding: 15px 30px;
+            }
+
+            section {
+                padding: 80px 30px;
+            }
+
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .about {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- =======================
+     HEADER / NAVBAR
+======================== -->
+<header>
+    <div class="navbar">
+        <div class="logo">GameZone</div>
+        <nav class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#games">Games</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </div>
+</header>
+
+<!-- =======================
+     HERO
+======================== -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h1>Enter the <span>Next Level</span> of Gaming</h1>
+        <p>Professional gaming hub for esports, next-gen games, and elite players worldwide.</p>
+        <a href="#games" class="btn">Explore Games</a>
+    </div>
+</section>
+
+<!-- =======================
+     GAMES SECTION
+======================== -->
+<section id="games">
+    <div class="section-title">
+        <h2>Featured Games</h2>
+        <p>Top competitive and trending games</p>
+    </div>
+
+    <div class="games-grid">
+        <div class="game-card">
+            <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e" alt="">
+            <div class="game-info">
+                <h3>Cyber Arena</h3>
+                <p>Fast-paced futuristic FPS with esports-level competition.</p>
+            </div>
+        </div>
+
+        <div class="game-card">
+            <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420" alt="">
+            <div class="game-info">
+                <h3>Battle Legends</h3>
+                <p>Strategic multiplayer battles with ranked leagues.</p>
+            </div>
+        </div>
+
+        <div class="game-card">
+            <img src="https://images.unsplash.com/photo-1556438064-2d7646166914" alt="">
+            <div class="game-info">
+                <h3>Night Racers</h3>
+                <p>High-speed racing in neon cyber cities.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- =======================
+     ABOUT SECTION
+======================== -->
+<section id="about">
+    <div class="about">
+        <div>
+            <h2 style="font-family: Orbitron;">About GameZone</h2>
+            <p style="color: var(--gray); margin-top: 20px;">
+                GameZone is a professional gaming platform built for competitive players,
+                streamers, and esports teams. We deliver high-quality gaming experiences,
+                tournaments, and community features.
+            </p>
+        </div>
+        <img src="https://images.unsplash.com/photo-1603481546579-65d935ba9cdd" alt="">
+    </div>
+</section>
+
+<!-- =======================
+     FOOTER
+======================== -->
+<footer id="contact">
+    <p>© 2025 GameZone. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
